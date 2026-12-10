@@ -6,7 +6,7 @@
   --line:#E2D6C0; --line-d:rgba(246,239,227,.14);
   --serif:Georgia,"Times New Roman",serif;
   --sans:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  --r:22px; --ease:cubic-bezier(.2,.7,.2,1); --spring:cubic-bezier(.34,1.56,.64,1);
+  --r:22px; --ease:cubic-bezier(.22,1,.36,1); --spring:cubic-bezier(.34,1.56,.64,1);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -52,7 +52,7 @@ button{font:inherit;cursor:pointer}
 .btn-line:hover{border-color:var(--accent2);background:rgba(246,239,227,.06)}
 
 /* ---------- reveals ---------- */
-.rv{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
 .rv.in{opacity:1;transform:none}
 
 /* ---------- phone frames ---------- */
