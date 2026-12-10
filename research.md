@@ -14,12 +14,15 @@
 11. **Up to 10 categories (1 primary + 9 secondary)** — "Coffee shop" primary + Tea house / Café / Breakfast restaurant secondary widens relevant searches. Source: https://services.google.com/fh/files/helpcenter/official_gbp_best_practices_playbook_2026.pdf
 12. **Median GBP has only ~11 photos; only 6% have just one** — Saras's 23 is decent but a refreshed, well-shot set stands out locally. Source: BrightLocal (above).
 
-## Competitor snapshot (from earlier live Maps pull, Ramanathapuram/Trichy Road)
-- Bistro & Co — 4.6★ / ~1,984 reviews (destination cafe)
-- Velan Kaappi — 4.2★ / ~1,291 reviews
-- Marutham's — 4.3★ / ~158 reviews
-- Brew'D — 3.7★ / 3 reviews · Coffee House — 5.0★ / 1 review
-- **Gap nobody owns:** everyday neighborhood filter-coffee + bun maska + badham milk positioning, Tamil+English voice, late hours (9:30 PM).
+## Competitor snapshot (verified via public Google Maps snippets, within ~3 km of 58 T Nagar)
+- Velan Kaappi — Cafe/Coffee shop — 4.2★ / ~1,286 reviews — phone + website — 5 AM–10 PM
+- Marutham's Coffee — Cafe/Coffee shop/Restaurant — 4.3★ / ~158 reviews — phone — 9 AM–10 PM
+- Chai n' Gupshup Tea Hangout — Cafe — 4.2★ / ~281 reviews — phone + website — 10:30 AM–9 PM
+- Kaappi Ready (Kongu Nagar) — Coffee shop — 4.5★ / 11 reviews — phone — 6 AM–10 PM
+- Kaappi ready (Pankaja Mills) — Coffee shop — 3.8★ / 6 reviews — no phone listed — 7 AM–9 PM
+- PACAMARA Filter Coffee — Coffee shop — 2.6★ / 7 reviews — no phone listed — 7 AM–10 PM
+- Coffee House (Medwin Hospital) — Coffee shop — 5.0★ / 1 review — 7 AM–9 PM
+- **Gap nobody owns:** everyday neighborhood filter-coffee + bun maska + badham milk positioning, Tamil+English voice, late hours to 9:30 PM. (Unverified: competitor post frequency and reply habits — not visible without owner dashboards.)
 
 ## Content formats that get attention
 Real food/drink photos > stock; short offer posts > announcements; owner replies visible publicly; fresh photos monthly; Q&A seeded with real questions.
