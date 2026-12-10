@@ -238,6 +238,33 @@ button{font:inherit;cursor:pointer}
 .gm-about{font-size:13.5px;color:#3c4043;line-height:1.65}
 .gm-foot{font-size:11px;color:#9aa0a6;padding:14px 0 8px;text-align:center}
 
+/* ---------- attractiveness scorecard ---------- */
+.score-grid{display:grid;gap:14px;max-width:640px;margin:0 auto 26px}
+@media(min-width:560px){.score-grid{grid-template-columns:1fr 1fr}}
+.score-col{border:1px solid var(--line-d);border-radius:14px;padding:16px 18px;background:rgba(246,239,227,.04)}
+.score-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}
+.score-head span{font-size:11px;letter-spacing:.18em;font-weight:700}
+.score-col.today .score-head span{color:#e8a08c}
+.score-col.after .score-head span{color:#9fd4ae}
+.score-head b{font-family:var(--serif);font-size:24px}
+.score-bar{height:8px;border-radius:5px;background:rgba(246,239,227,.1);overflow:hidden}
+.score-bar i{display:block;height:100%;border-radius:5px}
+.score-col.today .score-bar i{background:#c96a4a;width:40%}
+.score-col.after .score-bar i{background:#5fae7d;width:90%}
+.audit{max-width:860px;margin:0 auto;border-top:1px solid var(--line-d)}
+.audit-row{display:grid;grid-template-columns:1fr;gap:6px;padding:13px 4px;border-bottom:1px solid var(--line-d);align-items:center}
+@media(min-width:720px){.audit-row{grid-template-columns:1fr 130px 130px;gap:16px}}
+.audit-f{font-size:14px;color:#e6dac4;line-height:1.45}
+.audit-t,.audit-a{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-align:left}
+@media(min-width:720px){.audit-t,.audit-a{text-align:center}}
+.audit-t.miss,.audit-a.miss{color:#e88f78}
+.audit-t.warn,.audit-a.warn{color:#e8c48a}
+.audit-t.ok,.audit-a.ok{color:#9fd4ae}
+.audit-t::before,.audit-a::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px;vertical-align:1px}
+.audit-t.miss::before,.audit-a.miss::before{background:#e88f78}
+.audit-t.warn::before,.audit-a.warn::before{background:#e8c48a}
+.audit-t.ok::before,.audit-a.ok::before{background:#9fd4ae}
+
 /* ---------- reduced motion ---------- */
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
