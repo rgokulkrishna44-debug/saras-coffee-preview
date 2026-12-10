@@ -80,7 +80,11 @@
       of3: 'Website already live — just needs your phone number',
       of4: 'Weekly posts + review replies, ~10 min of your time',
       ofPrice: '/ month management · placeholder',
-      ofNote: 'No lock-in. Cancel anytime.'
+      ofNote: 'No lock-in. Cancel anytime.',
+      apKicker: 'Step 7 · Applied',
+      apTitle: 'The GBP checklist, applied to this listing',
+      apSub: 'Every item from the one-page checklist, ticked off against the preview above. Real listing untouched.',
+      apNote: 'Phone, website, prices and photos are placeholders until the owner fills CONFIG. Verification is the only step the owner must do themselves.'
     },
     ta: {
       heroSub: 'இன்று உங்கள் பட்டியலில் தொலைபேசி எண் மற்றும் இணையதளம் இல்லை. ஒவ்வொரு புலம், புகைப்படம், இடுகையும் நிரப்பப்பட்ட பின் அதே பட்டியல் இப்படி இருக்கும்.',
@@ -111,7 +115,11 @@
       of3: 'இணையதளம் ஏற்கனவே நேரலையில் — உங்கள் தொலைபேசி எண் மட்டும் தேவை',
       of4: 'வாராந்திர இடுகைகள் + மதிப்பாய்வு பதில்கள், ~10 நிமிடம்',
       ofPrice: '/ மாத நிர்வாகம் · மாதிரி விலை',
-      ofNote: 'பூட்டு இல்லை. எப்போது வேண்டுமானாலும் ரத்து செய்யலாம்.'
+      ofNote: 'பூட்டு இல்லை. எப்போது வேண்டுமானாலும் ரத்து செய்யலாம்.',
+      apKicker: 'படி 7 · பயன்படுத்தப்பட்டது',
+      apTitle: 'இந்த பட்டியலுக்கு GBP சரிபார்ப்பு பயன்படுத்தப்பட்டது',
+      apSub: 'ஒரு பக்க சரிபார்ப்பு பட்டியலில் உள்ள ஒவ்வொரு உருப்படியும் மேலே உள்ள முன்னோட்டத்துடன் ஒப்பிடப்பட்டது. உண்மையான பட்டியல் தொடப்படவில்லை.',
+      apNote: 'CONFIG ஐ உரிமையாளர் நிரப்பும் வரை தொலைபேசி, இணையதளம், விலைகள், புகைப்படங்கள் மாதிரிகளாக இருக்கும். சரிபார்ப்பு மட்டுமே உரிமையாளர் செய்ய வேண்டிய படி.'
     }
   };
 
